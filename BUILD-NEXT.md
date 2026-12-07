@@ -1,0 +1,4 @@
+# CURRENT NEXT TRANCHE — 7 December 2026
+Hoglah remains supporting execution infrastructure, not an immediate Abigail product-model or runtime dependency. No new implementation or model integration is requested at present. Preserve existing queue/provider functionality, robustness findings and earlier unmerged consumer-root PR #18. Do not infer exactly-once, crash-safe or restart-safe guarantees beyond evidence.
+
+If an actual dependency arises from Milcah or another product, identify the smallest required job submission/result/recovery contract and relevant verified failure modes, then propose a bounded fixture and review before extending scope. Direct vs transitive intentional contribution to Abigail must be demonstrated, not assumed. Do not create speculative federation links, publish a release or migrate production state. Existing independent maintenance tasks retain their own authority.
