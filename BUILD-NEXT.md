@@ -1,3 +1,11 @@
+# CURRENT NEXT TRANCHE — 8 December 2026, 23:02 UK
+Remain deferred. Abigail's quiet worker is presently a thin host-controlled experiment and Milcah has direct frontier harness invocation; no demonstrated requirement for a new mandatory execution service. If actual durable execution capability becomes necessary, inspect existing Hoglah functionality and propose minimum bounded job/claim/retry/result contract and failure evidence; distinguish work ownership from execution, idempotent publication from exactly-once model calls. Do not initiate speculative feature build, release, production migration or new federation link. Existing model work remains open; if a real requirement appears keep its IOMR via SCL service and record exact evidence. Preserve existing tasks and scope.
+
+## Model maintenance and frontier execution
+Owner direction: keep IOMR current as implementation progresses. Use the SCL semantic service against verified exact base and proposal revision; record source and observed evidence, trace added requirements, distinguish partial realisation from fulfilment, preserve claimed_basis provenance, unresolved questions and genuine approval. Return actual proposal/base/candidate hashes, validation/preview/coverage and rationale if no model amendment needed. Never write canonical model arrays directly or manufacture approval. SCL PR #98 is merged at 13f11014e17764aa8412a7088060530129aa7bcb (10,000 operation limit, shared schema/domain bound, 40 MB independent guard). Use reviewed main or successor. No arbitrary model fragmentation. For model-dependent work use own authorised frontier LLM (Opus, Codex, Grok as applicable), no local fallback/compulsory provider; deterministic tests need no model. Push actual code, tests, evidence and review revisions; previous tasks below historical where superseded.
+
+---
+
 # CURRENT NEXT TRANCHE — 7 December 2026
 Hoglah remains supporting execution infrastructure, not an immediate Abigail product-model or runtime dependency. No new implementation or model integration is requested at present. Preserve existing queue/provider functionality, robustness findings and earlier unmerged consumer-root PR #18. Do not infer exactly-once, crash-safe or restart-safe guarantees beyond evidence.
 
