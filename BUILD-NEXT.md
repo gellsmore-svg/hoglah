@@ -1,3 +1,9 @@
+# CURRENT NEXT TRANCHE — 9 December 2026 — M2 (deferred)
+
+Collective aim: Minimum Viable Interactive Mind, integration owner Abigail PR #1. No new mandatory execution service for M2.1–2.4; the first mind uses native authorised CLI harness and local Tirzah work records. Preserve existing job queue functionality and open proposals. If measured live quiet-cognition usage exposes a real execution/recovery or resource-control gap, report exact evidence and propose the smallest optional job/claim/retry/result adapter; distinguish cognitive work ownership (Abigail), persistence (Tirzah) and execution (host/Hoglah). No duplicate scheduler or compulsory provider, no exactly-once model-call claims, new credentials, unapproved spend or production deployment. Only resume implementation on an evidenced need and explicit reviewed scope. Maintain IOMR via reviewed SCL when a real contribution exists. Earlier direction retained below.
+
+---
+
 # CURRENT NEXT TRANCHE — 8 December 2026, 23:02 UK
 Remain deferred. Abigail's quiet worker is presently a thin host-controlled experiment and Milcah has direct frontier harness invocation; no demonstrated requirement for a new mandatory execution service. If actual durable execution capability becomes necessary, inspect existing Hoglah functionality and propose minimum bounded job/claim/retry/result contract and failure evidence; distinguish work ownership from execution, idempotent publication from exactly-once model calls. Do not initiate speculative feature build, release, production migration or new federation link. Existing model work remains open; if a real requirement appears keep its IOMR via SCL service and record exact evidence. Preserve existing tasks and scope.
 
