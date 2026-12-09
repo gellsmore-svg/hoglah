@@ -1,3 +1,9 @@
+# M2 integration direction — 9 December 2026
+
+Read `BUILD-NEXT.md` first. Hoglah is intentionally deferred from the first interactive Digital Mind; no new mandatory execution service or speculative implementation. Existing independent maintenance remains valid. Revisit only on evidenced execution needs and reviewed scope.
+
+---
+
 # AGENTS.md — working with Hoglah
 
 Short orientation for coding agents editing or calling this repository.
